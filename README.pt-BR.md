@@ -42,7 +42,7 @@ kiro-usage --demo
 
 ## Funcionalidades
 
-### 📊 Para onde foram meus créditos?
+### Para onde foram meus créditos?
 
 Cada sessão aparece com seus créditos, uso da janela de contexto, chamadas de ferramentas e repositório.
 `●` marca uma sessão em andamento, e `⚠` indica contexto quase cheio, quando o agente está prestes a
@@ -50,14 +50,14 @@ compactar o histórico e perder detalhes.
 
 ![Resumo das sessões](docs/img/pt-summary.png)
 
-### 💳 Saldo do plano e projeção do mês
+### Saldo do plano e projeção do mês
 
 O saldo real vem do servidor e inclui o uso feito em outras máquinas e na IDE. O `kiro-usage` então
 projeta onde você vai chegar na renovação, pelo ritmo até agora.
 
 ![Saldo do plano](docs/img/pt-plan.png)
 
-### 🧾 Custo por task (card do Jira ou change do OpenSpec)
+### Custo por task (card do Jira ou change do OpenSpec)
 
 As sessões são agrupadas pelo código do card no seu prompt (`SHOP-142`) ou pela change do
 [OpenSpec](https://github.com/Fission-AI/OpenSpec) em que o agente trabalhou. Assim você vê quanto
@@ -65,7 +65,7 @@ custou construir cada feature.
 
 ![Custo por task](docs/img/pt-by-task.png)
 
-### 📝 Relatório da task para colar no PR
+### Relatório da task para colar no PR
 
 ```bash
 kiro-usage --task SHOP-142
@@ -76,13 +76,13 @@ o agente escreveu. Fica pronto para a descrição do PR ou um comentário no Jir
 
 ![Relatório da task](docs/img/pt-task.png)
 
-### 📈 Histórico diário
+### Histórico diário
 
 Cada consulta do saldo é gravada num SQLite local, o que dá uma visão do gasto dia a dia.
 
 ![Histórico diário](docs/img/pt-history.png)
 
-### 🔔 Alertas no desktop, uma vez cada
+### Alertas no desktop, uma vez cada
 
 Use `--plan --notify`, ou deixe o widget fazer isso. Você recebe um aviso quando:
 
@@ -93,14 +93,14 @@ Use `--plan --notify`, ou deixe o widget fazer isso. Você recebe um aviso quand
 
 Cada alerta dispara uma vez por ciclo de cobrança, então você não recebe avisos repetidos.
 
-### 🖥️ Widget para o painel do KDE Plasma 6
+### Widget para o painel do KDE Plasma 6
 
 O painel mostra uma mini barra de uso, que fica amarela a partir de 70% e vermelha a partir de 90%.
 Clique nela para abrir o popup mostrado no topo desta página.
 
 <img src="docs/img/pt-panel.png" alt="Indicador no painel" width="368">
 
-### ⏱️ Acompanhamento ao vivo
+### Acompanhamento ao vivo
 
 ```bash
 kiro-usage --watch
@@ -194,7 +194,7 @@ e não é endossado ou patrocinado por eles. "Kiro" é marca registrada de seu r
 
 <div align="center">
 
-Se o `kiro-usage` te livrou de uma conta surpresa, ⭐ **dê uma estrela no repositório** para outras
+Se o `kiro-usage` te livrou de uma conta surpresa, **dê uma estrela no repositório** para outras
 pessoas o encontrarem.
 
 MIT © Evaldo Cardoso

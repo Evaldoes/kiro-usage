@@ -42,21 +42,21 @@ kiro-usage --demo
 
 ## Features
 
-### 📊 Where did my credits go?
+### Where did my credits go?
 
 Every session with its credits, context window usage, tool calls and repo. `●` marks a running session,
 and `⚠` means the context is almost full, so the agent is about to compact and lose detail.
 
 ![Session summary](docs/img/en-summary.png)
 
-### 💳 Plan balance and month-end projection
+### Plan balance and month-end projection
 
 The real balance comes from the server, including usage from other machines and the IDE. `kiro-usage`
 then projects where you will land at reset, based on your pace so far.
 
 ![Plan balance](docs/img/en-plan.png)
 
-### 🧾 Cost per task (Jira key or OpenSpec change)
+### Cost per task (Jira key or OpenSpec change)
 
 Sessions are grouped by the Jira key in your prompt (`SHOP-142`) or by the
 [OpenSpec](https://github.com/Fission-AI/OpenSpec) change the agent worked on. This shows what each
@@ -64,7 +64,7 @@ feature cost to build.
 
 ![Cost per task](docs/img/en-by-task.png)
 
-### 📝 A task report you can paste into your PR
+### A task report you can paste into your PR
 
 ```bash
 kiro-usage --task SHOP-142
@@ -75,13 +75,13 @@ a PR description or a Jira comment.
 
 ![Task report](docs/img/en-task.png)
 
-### 📈 Daily history
+### Daily history
 
 Each balance check is saved to a local SQLite file, which gives you a day-by-day view of your spending.
 
 ![Daily history](docs/img/en-history.png)
 
-### 🔔 Desktop alerts, each sent once
+### Desktop alerts, each sent once
 
 Run `--plan --notify`, or let the widget do it. You get notified when:
 
@@ -92,14 +92,14 @@ Run `--plan --notify`, or let the widget do it. You get notified when:
 
 Each alert fires once per billing cycle, so you won't get spammed.
 
-### 🖥️ KDE Plasma 6 panel widget
+### KDE Plasma 6 panel widget
 
 The panel shows a mini usage bar, which turns yellow at 70% and red at 90%. Click it to open the popup
 shown at the top of this page.
 
 <img src="docs/img/en-panel.png" alt="Panel indicator" width="368">
 
-### ⏱️ Live watch
+### Live watch
 
 ```bash
 kiro-usage --watch
@@ -192,7 +192,7 @@ Amazon Web Services or Kiro. "Kiro" is a trademark of its respective owner.
 
 <div align="center">
 
-If `kiro-usage` saved you from a surprise bill, ⭐ **star the repo** so other people can find it.
+If `kiro-usage` saved you from a surprise bill, **star the repo** so other people can find it.
 
 MIT © Evaldo Cardoso
 
