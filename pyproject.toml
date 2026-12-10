@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kiro-usage"
+version = "0.2.0"
+description = "Track Kiro CLI credits: plan balance, month-end projection, cost per task, live watch and a KDE Plasma panel widget."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Evaldo Cardoso" }]
+requires-python = ">=3.10"
+keywords = ["kiro", "kiro-cli", "ai", "credits", "usage", "monitor", "cost", "kde", "plasma", "openspec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development",
+    "Topic :: System :: Monitoring",
+]
+
+[project.urls]
+Homepage = "https://github.com/Evaldoes/kiro-usage"
+Issues = "https://github.com/Evaldoes/kiro-usage/issues"
+
+[project.scripts]
+kiro-usage = "kiro_usage.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
