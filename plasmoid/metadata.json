@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "local.kiro-usage",
+        "Name": "Kiro Usage",
+        "Description": "Créditos do kiro-cli (plano e sessões)",
+        "Icon": "utilities-system-monitor",
+        "Category": "System Information",
+        "Version": "0.1.0",
+        "License": "MIT"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
